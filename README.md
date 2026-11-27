@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://img.shields.io/badge/📄-Papyra_AI-4f46e5?style=for-the-badge&labelColor=1e1b4b" alt="Papyra AI" height="46"/>
+<img src="https://img.shields.io/badge/📄-Nex-Schlor-Mate-4f46e5?style=for-the-badge&labelColor=1e1b4b" alt="Papyra AI" height="46"/>
 
 # Papyra AI
 
