@@ -2,7 +2,7 @@
 
 # 📄 Papyra AI
 
-### AI-Powered RAG Research Paper Assistant
+RAG Based Research Paper Assistant
 
 Understand, summarize, compare, and review academic research papers using Retrieval-Augmented Generation (RAG) and Google Gemini.
 
@@ -405,7 +405,7 @@ These are **proposals, not implemented features**.
 
 ## 18. Author
 
-**<Your Name>**
+**<VISHAL KUMAR>**
 AI/ML Engineer
 
 - GitHub: [@your-username](https://github.com/your-username)
